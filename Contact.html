@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Contact — Your Name</title>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="index.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="brand" href="index.html">Your Name</a>
+			<nav class="nav">
+				<a href="index.html">Home</a>
+				<a href="Projects.html">Projects</a>
+				<a href="Service.html">Services</a>
+				<a href="Contact.html" class="cta">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container contact-page">
+		<h1>Get In Touch</h1>
+		<p>Tell me about your project or open role — I usually reply within 2 business days.</p>
+
+		<form id="contact-form" class="contact-form" novalidate>
+			<label>
+				Name
+				<input type="text" name="name" id="name" required>
+			</label>
+			<label>
+				Email
+				<input type="email" name="email" id="email" required>
+			</label>
+			<label>
+				Message
+				<textarea name="message" id="message" rows="6" required></textarea>
+			</label>
+			<div class="form-actions">
+				<button type="submit" class="btn">Send Message</button>
+			</div>
+			<p id="form-status" class="form-status" aria-live="polite"></p>
+		</form>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<p>© <span id="year-contact"></span> Your Name.</p>
+		</div>
+	</footer>
+
+	<script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Projects — Your Name</title>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="index.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="brand" href="index.html">Your Name</a>
+			<nav class="nav">
+				<a href="index.html">Home</a>
+				<a href="Projects.html">Projects</a>
+				<a href="Service.html">Services</a>
+				<a href="Contact.html" class="cta">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container">
+		<h1>Projects</h1>
+		<p>Filter and browse the projects I've shipped.</p>
+
+		<div class="project-filters">
+			<button data-filter="all" class="active">All</button>
+			<button data-filter="web">Web</button>
+			<button data-filter="design">Design</button>
+		</div>
+
+		<div class="projects-grid" id="projects-list">
+			<article class="project-card" data-category="web">
+				<img src="https://via.placeholder.com/800x450.png?text=Project+A" alt="Project A">
+				<h3>Project A</h3>
+				<p>Web app with performance improvements.</p>
+			</article>
+			<article class="project-card" data-category="design">
+				<img src="https://via.placeholder.com/800x450.png?text=Project+B" alt="Project B">
+				<h3>Project B</h3>
+				<p>Design system and component library.</p>
+			</article>
+			<article class="project-card" data-category="web">
+				<img src="https://via.placeholder.com/800x450.png?text=Project+C" alt="Project C">
+				<h3>Project C</h3>
+				<p>Accessible marketing site with CMS integration.</p>
+			</article>
+		</div>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<p>© <span id="year-projects"></span> Your Name.</p>
+		</div>
+	</footer>
+
+	<script src="app.js"></script>
+</body>
+</html>
+
